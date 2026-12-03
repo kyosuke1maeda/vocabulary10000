@@ -1,4 +1,4 @@
-const CACHE='vocabulary10000-v14';
+const CACHE='vocabulary10000-v15';
 const ROOT=new URL('./',self.location.href);const INDEX=new URL('index.html',ROOT).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(x=>new Request(new URL(x,ROOT),{cache:'reload'})));await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('vocabulary10000-')&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
