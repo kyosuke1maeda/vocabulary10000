@@ -1,7 +1,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import {getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import {getFirestore,doc,collection,onSnapshot,setDoc,serverTimestamp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
-const config={apiKey:'AIzaSyBUE2QlhxVUgD0tyu0PLcH2aT0QL9ji4do',authDomain:'vocabulary10000.firebaseapp.com',projectId:'vocabulary10000',storageBucket:'vocabulary10000.firebasestorage.app',messagingSenderId:'753838064409',appId:'1:753838064409:web:2a163ac425d2748f64fb88'};
+const config={apiKey: "AIzaSyBUE2QlhxVUgD0tyuOPlcH2aT0QL9ji4do",,authDomain:'vocabulary10000.firebaseapp.com',projectId:'vocabulary10000',storageBucket:'vocabulary10000.firebasestorage.app',messagingSenderId:'753838064409',appId:'1:753838064409:web:2a163ac425d2748f64fb88'};
 const app=initializeApp(config),auth=getAuth(app),db=getFirestore(app);
 let uid=null,unsub=null,epoch=0;
 window.cloudLoading=true;
